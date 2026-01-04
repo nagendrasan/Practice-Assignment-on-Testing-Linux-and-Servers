@@ -1,0 +1,62 @@
+=======Disk Usage ========
+Filesystem           Size  Used Avail Use% Mounted on
+/dev/mapper/cs-root   17G  4.5G   13G  27% /
+devtmpfs             1.8G     0  1.8G   0% /dev
+tmpfs                1.8G   84K  1.8G   1% /dev/shm
+tmpfs                731M  9.3M  722M   2% /run
+tmpfs                1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+/dev/sda2            960M  533M  428M  56% /boot
+tmpfs                366M  124K  366M   1% /run/user/1000
+tmpfs                366M   56K  366M   1% /run/user/0
+22M	/home
+===== NMON CPU Usage =====
+CPU001,CPU 1 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU002,CPU 2 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU003,CPU 3 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU004,CPU 4 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU005,CPU 5 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU006,CPU 6 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU_ALL,CPU Total localhost,User%,Sys%,Wait%,Idle%,Steal%,Busy,CPUs
+CPU001,T0001,2.2,9.3,0.0,88.5,0.0
+CPU002,T0001,2.2,9.7,0.0,88.1,0.0
+CPU003,T0001,2.2,10.8,12.4,74.6,0.0
+CPU004,T0001,1.1,6.5,0.0,92.4,0.0
+CPU005,T0001,0.0,9.7,0.0,90.3,0.0
+CPU006,T0001,3.3,9.2,0.0,87.5,0.0
+CPU_ALL,T0001,1.9,9.0,2.1,87.0,0.0,,6
+===== NMON MEMORY Usage =====
+===== NMON Process Usage =====
+PROC,Processes localhost,Runnable,Blocked,pswitch,syscall,read,write,fork,exec,sem,msg
+PROC,T0001,1,0,0.0,-1.0,-1.0,-1.0,0.0,-1.0,-1.0,-1.0
+=======Disk Usage ========
+Filesystem           Size  Used Avail Use% Mounted on
+/dev/mapper/cs-root   17G  4.5G   13G  27% /
+devtmpfs             1.8G     0  1.8G   0% /dev
+tmpfs                1.8G   84K  1.8G   1% /dev/shm
+tmpfs                731M  9.3M  722M   2% /run
+tmpfs                1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+/dev/sda2            960M  533M  428M  56% /boot
+tmpfs                366M  124K  366M   1% /run/user/1000
+tmpfs                366M   56K  366M   1% /run/user/0
+22M	/home
+===== NMON CPU Usage =====
+CPU001,CPU 1 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU002,CPU 2 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU003,CPU 3 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU004,CPU 4 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU005,CPU 5 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU006,CPU 6 localhost,User%,Sys%,Wait%,Idle%,Steal%
+CPU_ALL,CPU Total localhost,User%,Sys%,Wait%,Idle%,Steal%,Busy,CPUs
+CPU001,T0001,2.8,6.6,0.0,90.6,0.0
+CPU002,T0001,0.5,6.0,11.5,81.9,0.0
+CPU003,T0001,1.1,6.7,0.0,92.2,0.0
+CPU004,T0001,1.6,6.0,0.0,92.3,0.0
+CPU005,T0001,1.7,6.7,3.3,88.3,0.0
+CPU006,T0001,3.8,7.1,0.0,89.0,0.0
+CPU_ALL,T0001,1.8,6.8,2.5,88.9,0.0,,6
+===== NMON MEMORY Usage =====
+MEM,Memory MB localhost,memtotal,hightotal,lowtotal,swaptotal,memfree,highfree,lowfree,swapfree,memshared,cached,active,bigfree,buffers,swapcached,inactive
+MEM,T0001,3652.3,-0.0,-0.0,2048.0,2091.4,-0.0,-0.0,2048.0,14.1,708.4,960.2,-1.0,4.2,0.0,320.5
+===== NMON Process Usage =====
+PROC,Processes localhost,Runnable,Blocked,pswitch,syscall,read,write,fork,exec,sem,msg
+PROC,T0001,1,0,0.0,-1.0,-1.0,-1.0,0.0,-1.0,-1.0,-1.0
